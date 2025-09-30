@@ -1,0 +1,21 @@
+.features {
+  min-height: 60vh;   /* crece si hace falta */
+  padding: 4rem 0;
+}
+.features-grid {
+    display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+.container {
+ 
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+  /* Responsive */
+   @media (max-width: 768px) {
+  .features {
+    min-height: 100vh;
+    padding: 3rem 0;
+  }
+}

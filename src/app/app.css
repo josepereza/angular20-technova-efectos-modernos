@@ -1,0 +1,24 @@
+.tnv-app {
+  background: #0b1020;
+  color: #eaf2ff;
+  font-family: Inter, sans-serif;
+}
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+}
+.brand {
+  font-weight: 700;
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+  margin: 0;
+}
+.nav-links a {
+  color: #aaa;
+  text-decoration: none;
+}

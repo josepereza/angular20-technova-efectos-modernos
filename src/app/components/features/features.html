@@ -1,0 +1,16 @@
+
+
+  <section id="features" class="features">
+    <div class="container">
+          <h2 class="section-title">What we offer</h2>
+    <p class="section-sub">Modern web experiences that perform and delight users.</p>
+<br><br>
+   <div class="features-grid">
+    @for (f of features(); track $index) {
+
+<app-feature-card  [feature]="f"></app-feature-card>
+    }
+    </div>
+    </div>
+  
+  </section>
